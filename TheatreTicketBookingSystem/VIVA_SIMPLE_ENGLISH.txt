@@ -1,0 +1,64 @@
+MINI PROJECT VIVA - SIMPLE ENGLISH
+
+1. What is your project?
+My project is Theatre Ticket Booking Management System. It is used to add, view, update, cancel and search theatre ticket bookings.
+
+2. Which technologies did you use?
+I used Java 21, Spring Boot, Spring Data JPA and MySQL.
+
+3. What is Spring Boot?
+Spring Boot is a Java framework used to create stand-alone applications and REST APIs easily.
+
+4. What is REST API?
+REST API allows the client and server to communicate using HTTP methods like GET, POST, PUT and DELETE.
+
+5. Explain your four layers.
+Presentation layer receives API requests.
+Business layer contains booking rules and calculations.
+Persistence layer communicates with the database using JPA Repository.
+Database layer stores booking details in MySQL.
+
+6. What is Entity?
+Entity is a Java class mapped to a database table. TheatreBooking maps to TheatreBookings.
+
+7. What is DTO?
+DTO means Data Transfer Object. TheatreBookingDTO transfers booking data between the client and application.
+
+8. What is Repository?
+Repository performs database operations. TheatreRepository extends JpaRepository.
+
+9. What is JpaRepository?
+It provides ready-made methods like save, findAll, findById and delete.
+
+10. Why do you use @RestController?
+It marks a class as a REST controller and returns data as JSON.
+
+11. Why do you use @Service?
+It marks the business logic class as a Spring service.
+
+12. Why do you use @Entity?
+It marks a Java class as a database entity.
+
+13. What is @Id?
+It identifies the primary key field.
+
+14. What is @GeneratedValue?
+It generates the primary key automatically.
+
+15. Explain the total amount calculation.
+Total amount equals number of seats multiplied by unit price. In this project the default unit price is Rs.150 per seat.
+
+16. What validations are used?
+Customer name and movie name cannot be empty. Seats booked must be greater than zero. Show time must follow HH:mm format.
+
+17. Difference between GET and POST?
+GET reads data. POST creates a new booking.
+
+18. Difference between PUT and DELETE?
+PUT updates a booking. DELETE cancels a booking.
+
+19. What is MySQL?
+MySQL is a relational database used to store booking details.
+
+20. What is Swagger?
+Swagger UI helps us view and test REST API endpoints in a browser.
