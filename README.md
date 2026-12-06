@@ -221,25 +221,33 @@ To use a different ticket price, change the value of `theatre.ticket.unit-price`
 
 
 
-Database
+## **Database**
 
 
-Item	Value
+
+| Item | Value |
 
 
-Database name	theatre_booking_db
+|---|---|
 
 
-Table name	TheatreBookings
+| Database name | `theatre_booking_db` |
 
 
-The database is created automatically through the JDBC URL.
+
+| Table name | `TheatreBookings` |
+
+- The database is created automatically through the JDBC URL.
 
 
-Hibernate automatically creates/updates the TheatreBookings table.
+- Hibernate automatically creates/updates the `TheatreBookings` table.
 
 
-No manual table creation is required.
+- No manual table creation is required.
+
+
+
+---
 
 
 Prerequisites
