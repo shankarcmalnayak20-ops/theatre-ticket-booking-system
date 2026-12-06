@@ -343,7 +343,8 @@ TheatreTicketBookingSystem
 
 
 ### **Report by Customer Name**
-![Report by Customer](report%20by%20name.png)
+<img width="1870" height="955" alt="report by name" src="https://github.com/user-attachments/assets/7eb62941-78cf-4cf3-a0c1-62df37948aeb" />
+
 
 ---
 
