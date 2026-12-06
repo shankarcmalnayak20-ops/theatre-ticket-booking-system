@@ -250,75 +250,95 @@ To use a different ticket price, change the value of `theatre.ticket.unit-price`
 ---
 
 
-Prerequisites
 
-
-Java 21
-
-
-Maven
-
-
-MySQL 8 (service MySQL80 must be running)
-
-
-Eclipse IDE or any Spring Boot compatible IDE
+## **Prerequisites**
 
 
 
-
-How to Run
-
-
-Clone this repository:
+- Java 21
 
 
+- Maven
 
 
-
-bash
-git clone https://github.com/shankarcmalnayak20-ops/theater-booking-system.git
+- MySQL 8 (service **MySQL80** must be running)
 
 
-Open the TheatreTicketBookingSystem folder in Eclipse or your Spring Boot IDE.
-
-
-Open src/main/resources/application.properties and set your MySQL password:
+- Eclipse IDE or any Spring Boot compatible IDE
 
 
 
-
-properties
-
-
-spring.datasource.password=CHANGE_ME_TO_YOUR_MYSQL_PASSWORD
-
-
-Replace CHANGE_ME_TO_YOUR_MYSQL_PASSWORD with your actual MySQL root password and save the file.
+---
 
 
 
-Do not share or commit your real MySQL password.
+## **How to Run**
 
 
 
-Update the Maven project: Right-click Project → Maven → Update Project.
+1. Clone this repository:
 
 
-Make sure the MySQL80 service is running.
+
+   ```bash
 
 
-Run TheatreTicketBookingSystemApplication.java (Right-click → Run As → Java Application).
+   git clone https://github.com/shankarcmalnayak20-ops/theater-booking-system.git
+
+
+   ```
+
+
+
+2. Open the `TheatreTicketBookingSystem` folder in Eclipse or your Spring Boot IDE.
+
+
+
+3. Open `src/main/resources/application.properties` and set your MySQL password:
 
 
 
 
-Open Swagger UI in your browser:
+  ```properties
 
 
-
-text
-http://localhost:8080/swagger-ui/index.html
+   spring.datasource.password=CHANGE_ME_TO_YOUR_MYSQL_PASSWORD
+
+
+   ```
+
+
+
+   Replace `CHANGE_ME_TO_YOUR_MYSQL_PASSWORD` with your actual MySQL root password and save the file.
+
+
+
+   > **Do not share or commit your real MySQL password.**
+
+
+
+4. Update the Maven project: Right-click Project → Maven → Update Project.
+
+
+
+5. Make sure the **MySQL80** service is running.
+
+
+
+6. Run `TheatreTicketBookingSystemApplication.java` (Right-click → Run As → Java Application).
+
+
+
+7. Open Swagger UI in your browser:
+
+
+
+   ```text
+
+
+   http://localhost:8080/swagger-ui/index.html
+
+
 
 
 Port 8080 Already in Use?
