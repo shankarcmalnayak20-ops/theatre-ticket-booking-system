@@ -1,12 +1,14 @@
 # theatre-ticket-booking-system
 A Theatre Ticket Booking Management System developed using Java Spring Boot, MySQL, HTML, CSS, Bootstrap, and JavaScript. Features include seat selection, booking management, automatic ticket price calculation, digital ticket generation, and booking reports.
-Theatre Ticket Booking Management System
+
+
+##Theatre Ticket Booking Management System
 A RESTful backend application developed using Spring Boot and MySQL to manage theatre ticket bookings efficiently. It supports creating, viewing, updating and cancelling bookings, automatic total amount calculation, and report generation by show date, movie name and customer name. All APIs can be tested through Swagger UI.
 
-Student: SHANKAR H C
-USN: 4AL24CS180
+##Student: SHANKAR H C
+##USN: 4AL24CS180
 
-Features
+## Features
 Create a new theatre ticket booking.
 View all theatre bookings.
 Get booking details by ID.
@@ -20,8 +22,12 @@ Generate reports by customer name.
 Interactive API documentation and testing using Swagger UI.
 Automatic database and table creation using Hibernate.
 Proper HTTP status codes for every operation.
-Technologies Used
-Technology	Purpose
+
+
+##Technologies Used
+##Technology	Purpose
+
+
 Java 21	Programming language and runtime
 Spring Boot	Building the RESTful backend application
 Spring Web (Spring MVC)	REST controllers and HTTP handling
@@ -31,7 +37,9 @@ MySQL 8	Relational database
 Swagger UI (OpenAPI)	API documentation and testing
 Maven	Dependency management and build tool
 Eclipse / Spring Boot IDE	Development environment
-Booking Details
+
+
+##Booking Details
 The system manages the following information:
 
 Booking ID (auto-generated)
