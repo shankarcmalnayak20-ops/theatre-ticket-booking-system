@@ -355,24 +355,10 @@ If the application fails to start because port `8080` is occupied, stop the othe
 
 ---
 
-
-
 ## **REST API Endpoints**
+Base URL: http://localhost:8080
 
-Base URL: `http://localhost:8080`
-
-| Endpoint Name | HTTP Method | Endpoint URL | Parameters | Response | Status Code |
-|---|---|---|---|---|---|
-| BookingCreate | POST | `/api/v1/theatre-bookings` | Request Body | Booking details | 201 Created |
-| BookingDisplay | GET | `/api/v1/theatre-bookings` | None | List of bookings | 200 OK |
-| BookingGetById | GET | `/api/v1/theatre-bookings/{id}` | ID | Booking details | 200 OK |
-| BookingUpdate | PUT | `/api/v1/theatre-bookings/{id}` | ID, Request Body | Updated booking | 200 OK |
-| BookingCancel | DELETE | `/api/v1/theatre-bookings/{id}` | ID | Void | 204 No Content |
-| Report: Date | GET | `/api/v1/theatre-bookings/reports/date` | showDate | Report | 200 OK |
-| Report: Movie | GET | `/api/v1/theatre-bookings/reports/movie` | movieName | Report | 200 OK |
-| Report: Customer | GET | `/api/v1/theatre-bookings/reports/customer` | customerName | Report | 200 OK |
-
-
+<table border="1" cellpadding="6" cellspacing="0"> <thead> <tr> <th>Endpoint Name</th> <th>HTTP Method</th> <th>Endpoint URL</th> <th>Parameters</th> <th>Response</th> <th>Status Code</th> </tr> </thead> <tbody> <tr> <td>BookingCreate</td> <td>POST</td> <td><code>/api/v1/theatre-bookings</code></td> <td>Request Body</td> <td>Booking details</td> <td>201 Created</td> </tr> <tr> <td>BookingDisplay</td> <td>GET</td> <td><code>/api/v1/theatre-bookings</code></td> <td>None</td> <td>List of bookings</td> <td>200 OK</td> </tr> <tr> <td>BookingGetById</td> <td>GET</td> <td><code>/api/v1/theatre-bookings/{id}</code></td> <td>ID</td> <td>Booking details</td> <td>200 OK</td> </tr> <tr> <td>BookingUpdate</td> <td>PUT</td> <td><code>/api/v1/theatre-bookings/{id}</code></td> <td>ID, Request Body</td> <td>Updated booking</td> <td>200 OK</td> </tr> <tr> <td>BookingCancel</td> <td>DELETE</td> <td><code>/api/v1/theatre-bookings/{id}</code></td> <td>ID</td> <td>Void</td> <td>204 No Content</td> </tr> <tr> <td>Report: Date</td> <td>GET</td> <td><code>/api/v1/theatre-bookings/reports/date</code></td> <td>showDate</td> <td>Report</td> <td>200 OK</td> </tr> <tr> <td>Report: Movie</td> <td>GET</td> <td><code>/api/v1/theatre-bookings/reports/movie</code></td> <td>movieName</td> <td>Report</td> <td>200 OK</td> </tr> <tr> <td>Report: Customer</td> <td>GET</td> <td><code>/api/v1/theatre-bookings/reports/customer</code></td> <td>customerName</td> <td>Report</td> <td>200 OK</td> </tr> </tbody> </table>
 
 
 ### **Sample Report Requests**
