@@ -339,7 +339,8 @@ TheatreTicketBookingSystem
 
 
 ### **Report by Movie**
-![Report by Movie](report%20by%20movie.png)
+<img width="1875" height="959" alt="report by movie" src="https://github.com/user-attachments/assets/cf05b4b0-00d6-4224-bafe-930c164e6843" />
+
 
 ### **Report by Customer Name**
 ![Report by Customer](report%20by%20name.png)
