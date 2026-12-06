@@ -166,11 +166,12 @@ TotalAmount = SeatsBooked × UnitPrice
 
 ```
 
-Example:
+
+**Example:**
 
 
-
-text
+
+```text
 
 
 SeatsBooked = 3
@@ -182,8 +183,15 @@ UnitPrice   = Rs.150
 TotalAmount = 3 × 150 = Rs.450
 
 
-To use a different ticket price, change the value of theatre.ticket.unit-price and restart the application.
+```
 
+
+
+To use a different ticket price, change the value of `theatre.ticket.unit-price` and restart the application.
+
+
+
+---
 
 
 Date and Time Format
