@@ -341,56 +341,67 @@ To use a different ticket price, change the value of `theatre.ticket.unit-price`
 
 
 
-Port 8080 Already in Use?
-If the application fails to start because port 8080 is occupied, stop the other application using that port and run the project again.
+  ```
+
+
+
+### **Port 8080 Already in Use?**
+
+
+
+If the application fails to start because port `8080` is occupied, stop the other application using that port and run the project again.
+
+
+
+---
+
+
+
+## **REST API Endpoints**
+
+
+
+Base URL: `http://localhost:8080`
+
+
+
+| Endpoint Name | HTTP Method | Endpoint URL | Parameters | Response | Status Code |
+
+
+|---|---|---|---|---|---|
+
+
+| BookingCreate | POST | `/api/v1/theatre-bookings` | Request Body | Booking details | 201 Created |
+
+
+| BookingDisplay | GET | `/api/v1/theatre-bookings` | None | List of bookings | 200 OK |
+
+
+| BookingGetById | GET | `/api/v1/theatre-bookings/{id}` | ID | Booking details | 200 OK |
+
+
+| BookingUpdate | PUT | `/api/v1/theatre-bookings/{id}` | ID, Request Body | Updated booking | 200 OK |
+
+
+| BookingCancel | DELETE | `/api/v1/theatre-bookings/{id}` | ID | Void | 204 No Content |
+
+
+| Report: Date | GET | `/api/v1/theatre-bookings/reports/date` | `showDate` | Report | 200 OK |
+
+
+| Report: Movie | GET | `/api/v1/theatre-bookings/reports/movie` | `movieName` | Report | 200 OK |
+
+
+| Report: Customer | GET | `/api/v1/theatre-bookings/reports/customer` | `customerName` | Report | 200 OK |
+
+
+
+### **Sample Report Requests**
 
 
 
 
-REST API Endpoints:
-
-
-Base URL: http://localhost:8080
-
-
-
-Endpoint Name	HTTP Method	Endpoint URL	Parameters	Response	Status Code
-
-
-BookingCreate	POST	/api/v1/theatre-bookings	Request Body	Booking details	201 Created
-
-
-BookingDisplay	GET	/api/v1/theatre-bookings	None	List of bookings	200 OK
-
-
-BookingGetById	GET	/api/v1/theatre-bookings/{id}	ID	Booking details	200 OK
-
-
-BookingUpdate	PUT	/api/v1/theatre-bookings/{id}	ID, Request Body	Updated booking	200 OK
-
-
-BookingCancel	DELETE	/api/v1/theatre-bookings/{id}	ID	Void	204 No Content
-
-
-Report: Date	GET	/api/v1/theatre-bookings/reports/date	showDate	Report	200 OK
-
-
-Report: Movie	GET	/api/v1/theatre-bookings/reports/movie	movieName	Report	200 OK
-
-
-Report: Customer	GET	/api/v1/theatre-bookings/reports/customer	customerName	Report	200 OK
-
-
-
-
-Sample Report Requests
-
-
-
-
-
-
-text
+```text
 
 
 GET /api/v1/theatre-bookings/reports/date?showDate=2026-11-20
@@ -400,6 +411,11 @@ GET /api/v1/theatre-bookings/reports/movie?movieName=KGF
 
 
 GET /api/v1/theatre-bookings/reports/customer?customerName=Rahul
+
+
+```
+
+
 
 
 Sample Request Body (Create / Update)
