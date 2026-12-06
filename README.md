@@ -326,7 +326,9 @@ TheatreTicketBookingSystem
 
 
 ### **Output 2**
-![Output 2](output-2.png)
+
+<img width="1898" height="933" alt="output-2" src="https://github.com/user-attachments/assets/9ef78709-2432-44ae-8c44-06a29cbc3b1f" />
+
 
 ### **Output 3**
 ![Output 3](output-3.png)
