@@ -154,13 +154,17 @@ theatre.ticket.unit-price=150
 
 ```
 
-Formula:
+**Formula:**
 
 
-
-text
+
+```text
+
+
 TotalAmount = SeatsBooked × UnitPrice
 
+
+```
 
 Example:
 
