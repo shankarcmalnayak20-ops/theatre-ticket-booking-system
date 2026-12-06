@@ -605,80 +605,84 @@ TheatreTicketBookingSystem
 
 
 
-Screenshots
+
+## **Screenshots**
+
+
+
+### **Output 1**
+
+
+![Output 1](output-1.png)
+
+
+
+### **Output 2**
+
+
+![Output 2](output-2.png)
+
+
+
+### **Output 3**
+
+
+![Output 3](output-3.png)
+
+
+
+### **Report by Date**
+
+
+![Report by Date](report%20by%20date.png)
+
+
+
+### **Report by Movie**
+
+
+![Report by Movie](report%20by%20movie.png)
+
+
+
+### **Report by Customer Name**
+
+
+![Report by Customer](report%20by%20name.png)
+
+
+
+---
+
+
+
+## **Student Details**
 
 
 
 
-Output 1
+| | |
 
 
+|---|---|
 
 
-Output 1
+| **Student Name** | SHANKAR H C |
 
 
+| **USN** | 4AL24CS180 |
 
 
-
-Output 2
-
+| **Project** | Theatre Ticket Booking Management System |
 
 
-
-Output 2
-
+| **Backend** | Spring Boot |
 
 
+| **Database** | MySQL 8 |
 
 
-Output 3
-
-
-Output 3
-
-
-
-Report by Date
-
-
-Report by Date
-
-
-
-Report by Movie
-
-
-Report by Movie
-
-
-
-Report by Customer Name
-
-
-Report by Customer
-
-
-
-Student Details
-
-
-Student Name	SHANKAR H C
-
-
-USN	4AL24CS180
-
-
-Project	Theatre Ticket Booking Management System
-
-
-Backend	Spring Boot
-
-
-Database	MySQL 8
-
-
-Java Version	Java 21
+| **Java Version** | Java 21 |
 
 
 
