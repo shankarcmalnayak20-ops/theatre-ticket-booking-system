@@ -138,20 +138,21 @@ The system manages the following information:
 ---
 
 
-Ticket Price Calculation
-
-
-The default ticket price is Rs.150 per seat, configured in application.properties:
+## **Ticket Price Calculation**
 
 
 
+The default ticket price is **Rs.150 per seat**, configured in `application.properties`:
 
-
-properties
+
+
+```properties
 
 
 theatre.ticket.unit-price=150
 
+
+```
 
 Formula:
 
