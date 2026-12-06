@@ -60,37 +60,45 @@ A RESTful backend application developed using Spring Boot and MySQL to manage th
 
 
 
-Technologies Used
+## **Technologies Used**
 
 
-Technology	Purpose
+
+| Technology | Purpose |
 
 
-Java 21	Programming language and runtime
+|---|---|
 
 
-Spring Boot	Building the RESTful backend application
+| Java 21 | Programming language and runtime |
 
 
-Spring Web (Spring MVC)	REST controllers and HTTP handling
+| Spring Boot | Building the RESTful backend application |
 
 
-Spring Data JPA	Database operations and ORM
+| Spring Web (Spring MVC) | REST controllers and HTTP handling |
 
 
-Hibernate	Automatic table creation/update
+| Spring Data JPA | Database operations and ORM |
 
 
-MySQL 8	Relational database
+| Hibernate | Automatic table creation/update |
 
 
-Swagger UI (OpenAPI)	API documentation and testing
+| MySQL 8 | Relational database |
 
 
-Maven	Dependency management and build tool
+| Swagger UI (OpenAPI) | API documentation and testing |
 
 
-Eclipse / Spring Boot IDE	Development environment
+| Maven | Dependency management and build tool |
+
+
+| Eclipse / Spring Boot IDE | Development environment |
+
+
+
+---
 
 
 
