@@ -418,18 +418,20 @@ GET /api/v1/theatre-bookings/reports/customer?customerName=Rahul
 
 
 
-Sample Request Body (Create / Update)
-
-
-Adjust the field names below to match your actual entity/DTO class.
+### **Sample Request Body (Create / Update)**
 
 
 
+> Adjust the field names below to match your actual entity/DTO class.
 
 
-
-json
+
+```json
+
+
 {
+
+
   "customerName": "Rahul",
 
 
@@ -445,62 +447,76 @@ json
   "seatsBooked": 3
 
 
-
 }
 
 
-The totalAmount is calculated automatically by the application (3 × 150 = Rs.450).
+```
 
 
 
+The `totalAmount` is calculated automatically by the application (3 × 150 = Rs.450).
 
-Swagger UI
+
+
+---
+
+
+
+## **Swagger UI**
+
 
 
 After starting the application, open:
 
 
-
-
-
-text
+```text
 
 
 http://localhost:8080/swagger-ui/index.html
+
+
+
+```
+
 
 
 Using Swagger UI you can:
 
 
 
-Create a booking
+- Create a booking
 
 
-View all bookings
+- View all bookings
 
 
-View a booking by ID
+- View a booking by ID
 
 
-Update a booking
+- Update a booking
 
 
-Delete a booking
+- Delete a booking
 
 
-Generate date, movie and customer reports
-
-
-Project Structure
-
-
-Update this section to match your actual packages and file names.
+- Generate date, movie and customer reports
 
 
 
 
-
-text
+---
+
+
+
+## **Project Structure**
+
+
+
+> Update this section to match your actual packages and file names.
+
+
+
+```text
 
 
 TheatreTicketBookingSystem
@@ -539,53 +555,80 @@ TheatreTicketBookingSystem
 └── pom.xml
 
 
-Important Notes
+
+```
 
 
-Make sure MySQL80 is running before starting the application.
+
+---
 
 
-Enter the correct MySQL password in application.properties.
+
+## **Important Notes**
 
 
-Never share or push your real MySQL password to GitHub.
+
+1. Make sure **MySQL80** is running before starting the application.
 
 
-Use 24-hour time format such as 18:30.
+2. Enter the correct MySQL password in `application.properties`.
 
 
-Use yyyy-MM-dd date format such as 2026-11-20.
+3. Never share or push your real MySQL password to GitHub.
 
 
-The default ticket price is Rs.150 per seat.
+4. Use **24-hour time format** such as `18:30`.
 
 
-The database theatre_booking_db is created automatically.
+5. Use **yyyy-MM-dd** date format such as `2026-11-20`.
 
 
-Hibernate creates/updates the TheatreBookings table.
+6. The default ticket price is **Rs.150 per seat**.
 
 
-Use Swagger UI to test the REST APIs.
+7. The database `theatre_booking_db` is created automatically.
 
 
-If port 8080 is occupied, stop the other application first.
+8. Hibernate creates/updates the `TheatreBookings` table.
+
+
+9. Use Swagger UI to test the REST APIs.
+
+
+10. If port `8080` is occupied, stop the other application first.
+
+
+
+
+
+---
+
 
 
 Screenshots
 
 
-Output 1
 
 
 Output 1
 
 
 
+
+Output 1
+
+
+
+
+
 Output 2
 
 
+
+
 Output 2
+
+
 
 
 
