@@ -10,48 +10,53 @@ A RESTful backend application developed using Spring Boot and MySQL to manage th
 
 
 
-## Features
-Create a new theatre ticket booking.
+---
 
-
-View all theatre bookings.
-
-
-Get booking details by ID
-.
-Update an existing booking.
-
-
-Cancel (delete) a booking.
-
-
-Automatically calculate the total amount (SeatsBooked × UnitPrice).
-
-
-Configurable ticket price through application.properties.
-
-
-Generate reports by show date
-
-
-Generate reports by movie name.
-
-
-Generate reports by customer name.
-
-
-Interactive API documentation and testing using Swagger UI.
-
-
-Automatic database and table creation using Hibernate.
-
-
-Proper HTTP status codes for every operation.
+## **Features**
 
 
 
+- Create a new theatre ticket booking.
 
 
+- View all theatre bookings.
+
+
+- Get booking details by ID.
+
+
+- Update an existing booking.
+
+
+- Cancel (delete) a booking.
+
+
+- Automatically calculate the total amount (`SeatsBooked × UnitPrice`).
+
+
+- Configurable ticket price through `application.properties`.
+
+
+- Generate reports by show date.
+
+
+- Generate reports by movie name.
+
+
+- Generate reports by customer name.
+
+
+- Interactive API documentation and testing using Swagger UI.
+
+
+- Automatic database and table creation using Hibernate.
+
+
+- Proper HTTP status codes for every operation.
+
+
+
+---
 
 
 
