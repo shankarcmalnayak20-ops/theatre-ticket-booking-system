@@ -335,7 +335,8 @@ TheatreTicketBookingSystem
 
 
 ### **Report by Date**
-![Report by Date](report%20by%20date.png)
+<img width="1875" height="956" alt="report by date" src="https://github.com/user-attachments/assets/32042c39-df88-4448-bdc2-9d561c3b62c8" />
+
 
 ### **Report by Movie**
 ![Report by Movie](report%20by%20movie.png)
