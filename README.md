@@ -1,2 +1,216 @@
 # theatre-ticket-booking-system
 A Theatre Ticket Booking Management System developed using Java Spring Boot, MySQL, HTML, CSS, Bootstrap, and JavaScript. Features include seat selection, booking management, automatic ticket price calculation, digital ticket generation, and booking reports.
+Theatre Ticket Booking Management System
+A RESTful backend application developed using Spring Boot and MySQL to manage theatre ticket bookings efficiently. It supports creating, viewing, updating and cancelling bookings, automatic total amount calculation, and report generation by show date, movie name and customer name. All APIs can be tested through Swagger UI.
+
+Student: SHANKAR H C
+USN: 4AL24CS180
+
+Features
+Create a new theatre ticket booking.
+View all theatre bookings.
+Get booking details by ID.
+Update an existing booking.
+Cancel (delete) a booking.
+Automatically calculate the total amount (SeatsBooked × UnitPrice).
+Configurable ticket price through application.properties.
+Generate reports by show date.
+Generate reports by movie name.
+Generate reports by customer name.
+Interactive API documentation and testing using Swagger UI.
+Automatic database and table creation using Hibernate.
+Proper HTTP status codes for every operation.
+Technologies Used
+Technology	Purpose
+Java 21	Programming language and runtime
+Spring Boot	Building the RESTful backend application
+Spring Web (Spring MVC)	REST controllers and HTTP handling
+Spring Data JPA	Database operations and ORM
+Hibernate	Automatic table creation/update
+MySQL 8	Relational database
+Swagger UI (OpenAPI)	API documentation and testing
+Maven	Dependency management and build tool
+Eclipse / Spring Boot IDE	Development environment
+Booking Details
+The system manages the following information:
+
+Booking ID (auto-generated)
+Customer Name
+Movie Name
+Show Date
+Show Time
+Seats Booked
+Total Amount
+Ticket Price Calculation
+The default ticket price is Rs.150 per seat, configured in application.properties:
+
+
+
+properties
+theatre.ticket.unit-price=150
+Formula:
+
+
+
+text
+TotalAmount = SeatsBooked × UnitPrice
+Example:
+
+
+
+text
+SeatsBooked = 3
+UnitPrice   = Rs.150
+TotalAmount = 3 × 150 = Rs.450
+To use a different ticket price, change the value of theatre.ticket.unit-price and restart the application.
+
+Date and Time Format
+Field	Format	Example
+Show Date	yyyy-MM-dd	2026-11-20
+Show Time	HH:mm (24-hour)	18:30
+Do not use 6:30 PM. Always use the 24-hour format.
+
+Database
+Item	Value
+Database name	theatre_booking_db
+Table name	TheatreBookings
+The database is created automatically through the JDBC URL.
+Hibernate automatically creates/updates the TheatreBookings table.
+No manual table creation is required.
+Prerequisites
+Java 21
+Maven
+MySQL 8 (service MySQL80 must be running)
+Eclipse IDE or any Spring Boot compatible IDE
+How to Run
+Clone this repository:
+
+
+bash
+git clone https://github.com/shankarcmalnayak20-ops/theater-booking-system.git
+Open the TheatreTicketBookingSystem folder in Eclipse or your Spring Boot IDE.
+Open src/main/resources/application.properties and set your MySQL password:
+
+
+properties
+spring.datasource.password=CHANGE_ME_TO_YOUR_MYSQL_PASSWORD
+Replace CHANGE_ME_TO_YOUR_MYSQL_PASSWORD with your actual MySQL root password and save the file.
+
+Do not share or commit your real MySQL password.
+
+Update the Maven project: Right-click Project → Maven → Update Project.
+Make sure the MySQL80 service is running.
+Run TheatreTicketBookingSystemApplication.java (Right-click → Run As → Java Application).
+Open Swagger UI in your browser:
+
+
+text
+http://localhost:8080/swagger-ui/index.html
+Port 8080 Already in Use?
+If the application fails to start because port 8080 is occupied, stop the other application using that port and run the project again.
+
+REST API Endpoints
+Base URL: http://localhost:8080
+
+Endpoint Name	HTTP Method	Endpoint URL	Parameters	Response	Status Code
+BookingCreate	POST	/api/v1/theatre-bookings	Request Body	Booking details	201 Created
+BookingDisplay	GET	/api/v1/theatre-bookings	None	List of bookings	200 OK
+BookingGetById	GET	/api/v1/theatre-bookings/{id}	ID	Booking details	200 OK
+BookingUpdate	PUT	/api/v1/theatre-bookings/{id}	ID, Request Body	Updated booking	200 OK
+BookingCancel	DELETE	/api/v1/theatre-bookings/{id}	ID	Void	204 No Content
+Report: Date	GET	/api/v1/theatre-bookings/reports/date	showDate	Report	200 OK
+Report: Movie	GET	/api/v1/theatre-bookings/reports/movie	movieName	Report	200 OK
+Report: Customer	GET	/api/v1/theatre-bookings/reports/customer	customerName	Report	200 OK
+Sample Report Requests
+
+
+text
+GET /api/v1/theatre-bookings/reports/date?showDate=2026-11-20
+GET /api/v1/theatre-bookings/reports/movie?movieName=KGF
+GET /api/v1/theatre-bookings/reports/customer?customerName=Rahul
+Sample Request Body (Create / Update)
+Adjust the field names below to match your actual entity/DTO class.
+
+
+
+json
+{
+  "customerName": "Rahul",
+  "movieName": "KGF",
+  "showDate": "2026-11-20",
+  "showTime": "18:30",
+  "seatsBooked": 3
+}
+The totalAmount is calculated automatically by the application (3 × 150 = Rs.450).
+
+Swagger UI
+After starting the application, open:
+
+
+
+text
+http://localhost:8080/swagger-ui/index.html
+Using Swagger UI you can:
+
+Create a booking
+View all bookings
+View a booking by ID
+Update a booking
+Delete a booking
+Generate date, movie and customer reports
+Project Structure
+Update this section to match your actual packages and file names.
+
+
+
+text
+TheatreTicketBookingSystem
+├── src/main/java/.../
+│   ├── controller      # REST controllers
+│   ├── service         # Business logic
+│   ├── repository      # Spring Data JPA repositories
+│   ├── model           # Entity classes
+│   ├── dto             # Request/response objects
+│   ├── exception       # Exception handling
+│   └── TheatreTicketBookingSystemApplication.java
+├── src/main/resources/
+│   └── application.properties
+└── pom.xml
+Important Notes
+Make sure MySQL80 is running before starting the application.
+Enter the correct MySQL password in application.properties.
+Never share or push your real MySQL password to GitHub.
+Use 24-hour time format such as 18:30.
+Use yyyy-MM-dd date format such as 2026-11-20.
+The default ticket price is Rs.150 per seat.
+The database theatre_booking_db is created automatically.
+Hibernate creates/updates the TheatreBookings table.
+Use Swagger UI to test the REST APIs.
+If port 8080 is occupied, stop the other application first.
+Screenshots
+Output 1
+Output 1
+
+Output 2
+Output 2
+
+Output 3
+Output 3
+
+Report by Date
+Report by Date
+
+Report by Movie
+Report by Movie
+
+Report by Customer Name
+Report by Customer
+
+Student Details
+Student Name	SHANKAR H C
+USN	4AL24CS180
+Project	Theatre Ticket Booking Management System
+Backend	Spring Boot
+Database	MySQL 8
+Java Version	Java 21
+
