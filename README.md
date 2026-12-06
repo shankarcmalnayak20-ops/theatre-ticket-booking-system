@@ -194,19 +194,28 @@ To use a different ticket price, change the value of `theatre.ticket.unit-price`
 ---
 
 
-Date and Time Format
+## **Date and Time Format**
 
 
-Field	Format	Example
+
+| Field | Format | Example |
 
 
-Show Date	yyyy-MM-dd	2026-11-20
+|---|---|---|
 
 
-Show Time	HH:mm (24-hour)	18:30
+| Show Date | `yyyy-MM-dd` | `2026-11-20` |
 
 
-Do not use 6:30 PM. Always use the 24-hour format.
+| Show Time | `HH:mm` (24-hour) | `18:30` |
+
+
+
+> Do **not** use `6:30 PM`. Always use the 24-hour format.
+
+
+
+---
 
 
 
