@@ -331,7 +331,8 @@ TheatreTicketBookingSystem
 
 
 ### **Output 3**
-![Output 3](output-3.png)
+<img width="1886" height="957" alt="output-3" src="https://github.com/user-attachments/assets/2e205463-0404-430b-978f-19f2b6f56a0a" />
+
 
 ### **Report by Date**
 ![Report by Date](report%20by%20date.png)
