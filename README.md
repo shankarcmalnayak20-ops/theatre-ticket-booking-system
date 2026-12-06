@@ -208,9 +208,14 @@ How to Run
 
 Clone this repository:
 
+
+
+
 
 bash
 git clone https://github.com/shankarcmalnayak20-ops/theater-booking-system.git
+
+
 Open the TheatreTicketBookingSystem folder in Eclipse or your Spring Boot IDE.
 Open src/main/resources/application.properties and set your MySQL password:
 
