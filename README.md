@@ -105,32 +105,37 @@ A RESTful backend application developed using Spring Boot and MySQL to manage th
 
 
 
-Booking Details
+## **Booking Details**
+
 
 
 The system manages the following information:
 
 
 
-Booking ID (auto-generated)
+- Booking ID (auto-generated)
 
 
-Customer Name
+- Customer Name
 
 
-Movie Name
+- Movie Name
 
 
-Show Date
+- Show Date
 
 
-Show Time
+- Show Time
 
 
-Seats Booked
+- Seats Booked
 
 
-Total Amount
+- Total Amount
+
+
+
+---
 
 
 Ticket Price Calculation
