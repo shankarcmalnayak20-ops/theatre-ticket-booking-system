@@ -10,9 +10,16 @@ A RESTful backend application developed using Spring Boot and MySQL to manage th
 
 ## Features
 Create a new theatre ticket booking.
+
+
 View all theatre bookings.
-Get booking details by ID.
+
+
+Get booking details by ID
+.
 Update an existing booking.
+
+
 Cancel (delete) a booking.
 Automatically calculate the total amount (SeatsBooked × UnitPrice).
 Configurable ticket price through application.properties.
