@@ -47,6 +47,8 @@ Automatic database and table creation using Hibernate.
 Proper HTTP status codes for every operation.
 
 
+
+
 ##Technologies Used
 
 
@@ -80,58 +82,130 @@ Maven	Dependency management and build tool
 Eclipse / Spring Boot IDE	Development environment
 
 
+
+
 ##Booking Details
 The system manages the following information:
 
 Booking ID (auto-generated)
+
+
 Customer Name
+
+
 Movie Name
+
+
 Show Date
+
+
 Show Time
+
+
 Seats Booked
+
+
 Total Amount
+
+
 Ticket Price Calculation
+
+
 The default ticket price is Rs.150 per seat, configured in application.properties:
+
+
 
 
 
 properties
+
+
 theatre.ticket.unit-price=150
+
+
 Formula:
 
 
 
 text
 TotalAmount = SeatsBooked × UnitPrice
+
+
 Example:
 
 
 
 text
+
+
 SeatsBooked = 3
+
+
 UnitPrice   = Rs.150
+
+
 TotalAmount = 3 × 150 = Rs.450
+
+
 To use a different ticket price, change the value of theatre.ticket.unit-price and restart the application.
 
+
+
 Date and Time Format
+
+
 Field	Format	Example
+
+
 Show Date	yyyy-MM-dd	2026-11-20
+
+
 Show Time	HH:mm (24-hour)	18:30
+
+
 Do not use 6:30 PM. Always use the 24-hour format.
 
-Database
+
+
+##Database
+
+
 Item	Value
+
+
 Database name	theatre_booking_db
+
+
 Table name	TheatreBookings
+
+
 The database is created automatically through the JDBC URL.
+
+
 Hibernate automatically creates/updates the TheatreBookings table.
+
+
 No manual table creation is required.
+
+
 Prerequisites
+
+
 Java 21
+
+
 Maven
+
+
 MySQL 8 (service MySQL80 must be running)
+
+
 Eclipse IDE or any Spring Boot compatible IDE
+
+
 How to Run
+
+
 Clone this repository:
 
 
