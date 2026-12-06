@@ -21,28 +21,62 @@ Update an existing booking.
 
 
 Cancel (delete) a booking.
+
+
 Automatically calculate the total amount (SeatsBooked × UnitPrice).
+
+
 Configurable ticket price through application.properties.
-Generate reports by show date.
+
+
+Generate reports by show date
+
+
 Generate reports by movie name.
+
+
 Generate reports by customer name.
+
+
 Interactive API documentation and testing using Swagger UI.
+
+
 Automatic database and table creation using Hibernate.
+
+
 Proper HTTP status codes for every operation.
 
 
 ##Technologies Used
-##Technology	Purpose
+
+
+Technology	Purpose
 
 
 Java 21	Programming language and runtime
+
+
 Spring Boot	Building the RESTful backend application
+
+
 Spring Web (Spring MVC)	REST controllers and HTTP handling
+
+
 Spring Data JPA	Database operations and ORM
+
+
 Hibernate	Automatic table creation/update
+
+
 MySQL 8	Relational database
+
+
 Swagger UI (OpenAPI)	API documentation and testing
+
+
 Maven	Dependency management and build tool
+
+
 Eclipse / Spring Boot IDE	Development environment
 
 
